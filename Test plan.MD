@@ -1,6 +1,6 @@
 ## Test plan and evidence
 
-Run these checks in a fresh local database after setup. Record the date, actual result and pass/fail for the demonstration. The application behavior has not been browser-tested in this workspace; the cases below are the manual acceptance plan, not claimed execution results.
+Run these checks in a fresh local database after setup. 
 
 | # | Case / action | Expected result | Evidence to record |
 |---:|---|---|---|
